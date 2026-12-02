@@ -41,8 +41,6 @@ redirect_from:
 - Sheng, X., Liang, X., Tang, C., **Zuo, Z.**, Bian, Y., Xie, Y., ... and Liu, D. (2026). Recent Advances of End-to-End Video Coding Technologies for AVS Standard Development. arXiv preprint arXiv:2602.00483.
 - **Z. Zuo**, Z. Li, C. Tang, Y. Bian, L. Li and D. Liu, "Neural Video Compression with Intra-Guided Context Modulation," 2026 IEEE International Conference on Multimedia and Expo (ICME), Bangkok, Thailand, 2026, pp. 1-6, doi: 10.1109/ICME66108.2026.11791801.
 
-.
-
 
 <span class='anchor' id='-ryjx'></span>
 
