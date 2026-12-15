@@ -36,10 +36,10 @@ redirect_from:
 <span class='anchor' id='-lwzl'></span>
 
 # 📝 论文
--	**Zuo, Z.**, Zhang, J., &amp; Jin, Y. (2023, December). The Role of Science and Technology Innovation Competition in Talent Cultivation and Development. In International Conference on Computer Science and Education (pp. 62-72). Singapore: Springer Nature Singapore.
-- **Zuo, Z.**, Liao, J., Song, X., Liu, Z., Zheng, H., &amp; Liu, D. (2024, December). Frame level content adaptive λ for neural video compression. In 2024 IEEE International Conference on Visual Communications and Image Processing (VCIP) (pp. 1-5). IEEE. (**Note: In Fig.1, the arrow from current frame to Context Generator is wrong. The correct version is from buffer to Context Generator. And the hierarchical weights in the implementation details were mistakenly written as [0.9,1.2,0.5,0.9]. The correct setting is [0.5,1.2,0.5,0.9], which is consistent with the actual implementation. Both mistakes do not influence the reported results.**)
-- Sheng, X., Liang, X., Tang, C., **Zuo, Z.**, Bian, Y., Xie, Y., ... &amp; Liu, D. (2026). Recent Advances of End-to-End Video Coding Technologies for AVS Standard Development. arXiv preprint arXiv:2602.00483.
-- **Zuo, Z.**, Li, Z., Tang, C., Bian, Y., Li, L., &amp; Liu, D. (2026, July). Neural Video Compression with Intra-Guided Context Modulation. In 2026 IEEE International Conference on Multimedia and Expo (ICME) (pp. 1-6). IEEE.
+-	**Zuo, Z.**, Zhang, J., and Jin, Y. (2023, December). The Role of Science and Technology Innovation Competition in Talent Cultivation and Development. In International Conference on Computer Science and Education (pp. 62-72). Singapore: Springer Nature Singapore.
+- **Zuo, Z.**, Liao, J., Song, X., Liu, Z., Zheng, H., and Liu, D. (2024, December). Frame level content adaptive λ for neural video compression. In 2024 IEEE International Conference on Visual Communications and Image Processing (VCIP) (pp. 1-5). IEEE. (**Note: In Fig.1, the arrow from current frame to Context Generator is wrong. The correct version is from buffer to Context Generator. And the hierarchical weights in the implementation details were mistakenly written as [0.9,1.2,0.5,0.9]. The correct setting is [0.5,1.2,0.5,0.9], which is consistent with the actual implementation. Both mistakes do not influence the reported results.**)
+- Sheng, X., Liang, X., Tang, C., **Zuo, Z.**, Bian, Y., Xie, Y., ... and Liu, D. (2026). Recent Advances of End-to-End Video Coding Technologies for AVS Standard Development. arXiv preprint arXiv:2602.00483.
+- **Zuo, Z.**, Li, Z., Tang, C., Bian, Y., Li, L., and Liu, D. (2026, July). Neural Video Compression with Intra-Guided Context Modulation. In 2026 IEEE International Conference on Multimedia and Expo (ICME) (pp. 1-6). IEEE.
 
 
 <span class='anchor' id='-ryjx'></span>
